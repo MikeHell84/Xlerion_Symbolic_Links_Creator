@@ -1,0 +1,17 @@
+[
+    {
+        "source_path": "X:/DataFiles/Audio Projects",
+        "link_path": "D:/CacheSSD/ProyectosMusicales",
+        "description": "Archivos  para la Musica"
+    },
+    {
+        "source_path": "X:/DataFiles/3DFiles",
+        "link_path": "D:/CacheSSD/3DModelsExternalDisk",
+        "description": "Archivos para 3D Max"
+    },
+    {
+        "source_path": "X:/DataFiles/AdobeFiles/IllustratorFiles",
+        "link_path": "D:/CacheSSD/IllustratorFilesData",
+        "description": "Proyectos y Archivos de Illustrator"
+    }
+]
